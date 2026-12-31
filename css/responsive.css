@@ -1,0 +1,15 @@
+/* Mobile screens */
+@media (max-width: 600px) {
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task {
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    width: 100%;
+    text-align: right;
+  }
+}
